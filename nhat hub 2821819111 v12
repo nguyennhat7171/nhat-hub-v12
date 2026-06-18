@@ -1,0 +1,57 @@
+if not game:IsLoaded() then
+    game.Loaded:Wait()
+end
+
+print("✅ Nhat Hub Loader - Attack on Titan Revolution")
+
+if game.PlaceId == 111446873000464 then
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_ARX")
+    loadstring(scriptSource)()
+    
+elseif game.PlaceId == 108533757090220 or game.PlaceId == 123516946198836 then
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_GTD.lua")
+    loadstring(scriptSource)()
+    
+elseif game.PlaceId == 17282336195 or game.PlaceId == 17400753636 then
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_AG.lua")
+    loadstring(scriptSource)()
+    
+elseif game.PlaceId == 107573139811370 or game.PlaceId == 72115712027203 then
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_AC.lua")
+    loadstring(scriptSource)()
+    
+elseif game.PlaceId == 17899227840 or game.PlaceId == 133424448378099 then
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_AUV.lua")
+    loadstring(scriptSource)()
+    
+elseif game.PlaceId == 133410800847665 or game.PlaceId == 106402284955512 or game.PlaceId == 100391355714091 then
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_UTD.lua")
+    loadstring(scriptSource)()
+    
+elseif game.PlaceId == 85661754644506 or game.PlaceId == 76806550943352 then
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_AP.lua")
+    loadstring(scriptSource)()
+    
+elseif game.PlaceId == 90738171169572 then
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_ATS.lua")
+    loadstring(scriptSource)()
+    
+elseif game.PlaceId == 126297188712308 or game.PlaceId == 80353351682367 then
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_AO.lua")
+    loadstring(scriptSource)()
+    
+else
+    -- Attack on Titan Revolution
+    local scriptSource = game:HttpGet("https://raw.githubusercontent.com/Lixtron/Hub/refs/heads/main/LixHub_AOTR.lua")
+    loadstring(scriptSource)()
+end
+
+-- Đổi tên GUI thành Nhat Hub (nếu script hỗ trợ)
+wait(3)
+for _, v in pairs(game:GetDescendants()) do
+    if v:IsA("TextLabel") or v:IsA("TextButton") then
+        if v.Text:find("Lix") or v.Text:find("LixHub") then
+            v.Text = v.Text:gsub("LixHub", "Nhat Hub"):gsub("Lix", "Nhat")
+        end
+    end
+end
